@@ -58,10 +58,22 @@
   </script>
 </head>
 <body>
-  <header>
-    <img class="avatar" src="https://avatars.githubusercontent.com/u/43190306?v=4" alt="Foto de Arissandro" width="120" height="120">
+  <nav class="topnav" aria-label="Navegação principal">
+    <div class="topnav-inner">
+      <a class="brand" href="index.html">Arissandro</a>
+      <div class="menu">
+        <a href="index.html" class="active" aria-current="page">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/43190306?v=4" alt="Foto de Arissandro" width="128" height="128">
     <h1>Arissandro</h1>
-    <p class="tagline">Tecnologia, aprendizado e inteligência artificial.</p>
+    <p>Tecnologia, aprendizado e inteligência artificial.</p>
     <nav class="social" aria-label="Redes sociais">
       <a href="https://github.com/arissandrodev">GitHub</a>
       <a href="https://bsky.app/profile/arissandrodev.bsky.social">Bluesky</a>
@@ -72,56 +84,50 @@
   </header>
 
   <main>
-    <section id="sobre">
-      <h2>Sobre</h2>
-      <p>Sou o Arissandro. Trabalho com desenvolvimento de software, ensino programação para iniciantes e estudo inteligência artificial. Aqui eu registro o que estou aprendendo e construindo, um passo de cada vez.</p>
-    </section>
+    <p class="intro">Sou o Arissandro. Trabalho com desenvolvimento de software, ensino programação para iniciantes e estudo inteligência artificial. Aqui eu registro o que estou aprendendo e construindo, um passo de cada vez.</p>
 
-    <section id="fazendo">
-      <h2>O que eu faço</h2>
-      <ul>
-        <li><strong>Aprender em público:</strong> registrar a jornada de estudos e os projetos no caminho.</li>
-        <li><strong>Desenvolvimento de software:</strong> construir e manter aplicações, com foco em C#, .NET e ASP.NET.</li>
-        <li><strong>Engenharia de prompt e IA:</strong> aprender a conversar com a IA do jeito certo e usar isso no trabalho e nos estudos.</li>
-        <li><strong>Ensinar programação:</strong> aulas para iniciantes em Python, HTML e Scratch.</li>
-      </ul>
-    </section>
+    <div class="grid">
+      <article class="card">
+        <span class="card-icon">👋</span>
+        <h2>Sobre</h2>
+        <p>Quem eu sou, onde trabalho, o que estudo e as certificações que já conquistei no caminho.</p>
+        <a class="card-link" href="sobre.html">Conhecer mais →</a>
+      </article>
 
-    <section id="certificacoes">
-      <h2>Certificações e estudos</h2>
-      <ul>
-        <li>Engenharia de Prompt, Rocketseat</li>
-        <li>Certificação Cisco</li>
-        <li>44 cursos concluídos na Alura, foco em Programação Web</li>
-        <li>Gestão de Tecnologia da Informação, UNICEP São Carlos</li>
-      </ul>
-    </section>
+      <article class="card">
+        <span class="card-icon">💻</span>
+        <h2>Projetos</h2>
+        <p>O que estou construindo: sistemas, estudos e experimentos com código de verdade.</p>
+        <a class="card-link" href="projetos.html">Ver projetos →</a>
+      </article>
 
-    <section id="projetos">
-      <h2>Projetos</h2>
-      <ul>
-        <li><strong>Tekonecta:</strong> projeto independente em React e TypeScript, do front ao back-end.</li>
-      </ul>
-      <p>Mais projetos em breve.</p>
-    </section>
+      <article class="card">
+        <span class="card-icon">✉️</span>
+        <h2>Contato</h2>
+        <p>Quer trocar uma ideia, tirar uma dúvida ou falar de um projeto? Me encontra aqui.</p>
+        <a class="card-link" href="contato.html">Falar comigo →</a>
+      </article>
+    </div>
 
-    <section id="links">
-      <h2>Onde me encontrar</h2>
-      <ul>
-        <li><a href="https://github.com/arissandrodev">GitHub, arissandrodev</a></li>
-        <li><a href="https://bsky.app/profile/arissandrodev.bsky.social">Bluesky, arissandrodev</a></li>
-        <li><a href="https://www.instagram.com/arissandro.francisco/">Instagram, arissandro.francisco</a></li>
-        <li><a href="https://www.tiktok.com/@hiddenstacks">TikTok, Hidden Stacks</a></li>
-        <li><a href="https://www.linkedin.com/in/arissandro">LinkedIn</a></li>
-        <li><a href="https://www.superprof.com.br/aulas-programacao-dinamicas-praticas-divertidas-feitas-para-seu-ritmo-sem-complicacao.html">Superprof, aulas de programação</a></li>
-        <li><a href="https://cursos.alura.com.br/user/arissandro">Alura</a></li>
-      </ul>
-    </section>
+    <div class="grid">
+      <article class="card">
+        <span class="card-icon">🚀</span>
+        <h3>Aprender em público</h3>
+        <p>Registro a jornada de estudos e os projetos no caminho, do básico até o que uso no trabalho.</p>
+      </article>
 
-    <section id="contato">
-      <h2>Contato</h2>
-      <p><a href="mailto:contatoarissandro@gmail.com">contatoarissandro@gmail.com</a></p>
-    </section>
+      <article class="card">
+        <span class="card-icon">🤖</span>
+        <h3>Engenharia de prompt e IA</h3>
+        <p>Aprender a conversar com a IA do jeito certo e usar isso no trabalho e nos estudos.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-icon">🎓</span>
+        <h3>Ensinar programação</h3>
+        <p>Aulas para iniciantes em Python, HTML e Scratch, no ritmo de cada aluno.</p>
+      </article>
+    </div>
   </main>
 
   <footer>
